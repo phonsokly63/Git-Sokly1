@@ -1,0 +1,4 @@
+bin/
+node_modukes?
+obj?
+*.log
